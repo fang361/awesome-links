@@ -31,6 +31,7 @@
 
 - [Remove.bg](https://www.remove.bg) — 一键抠图
 - [TinyPNG](https://tinypng.com) — 图片压缩神器
+- [LobbyClip](https://www.lobbyclip.com/zh/) — 免费双图排版预览及 PNG 下载，无需登录；独立的双人视频生成功能付费
 - [Regex101](https://regex101.com) — 正则在线测试
 - [JSON.cn](https://www.json.cn) — 在线 JSON 格式化 / 校验
 - [10 Minute Mail](https://10minutemail.com) — 临时邮箱，收验证码不泄露主邮箱
